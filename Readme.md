@@ -15,6 +15,13 @@ Modes:
 ## Screenshots
 ![Tic Tac Toe](image.png)
 
+## Build Instruction
+1. Open **powershell** or **cmd**, and run 
+`git clone git@github.com:abhi907625/Tic-Tac-Toe.git Tic-Tac-Toe` command.
+2. `cd Tic-Tac-Toe`, then run `cmake -B build`
+3. Finally, run `cmake --build build`
+4. For Powershell, `build/bin/Debug/main.exe`, or If you are using cmd, `build\bin\Debug\main.exe`
+
 ## Todo
 1. Background
 2. Menu screen
